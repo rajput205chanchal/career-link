@@ -5,20 +5,20 @@
     "lib": ["DOM", "DOM.Iterable", "ESNext"],
     "allowJs": false,
     "skipLibCheck": true,
-    // "esModuleInterop": false, // deprecated, removed for TS 7.0 compatibility
+
     "allowSyntheticDefaultImports": true,
     "strict": true,
     "forceConsistentCasingInFileNames": true,
+
     "module": "ESNext",
-    // "moduleResolution": "Node", // deprecated, removed for TS 7.0 compatibility
-    "ignoreDeprecations": "6.0",
+    "moduleResolution": "Bundler",
+
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
     "jsx": "react-jsx"
-    // "baseUrl": ".", // deprecated, removed for TS 7.0 compatibility
-    // "paths": { "@/*": ["src/*"] } // removed because baseUrl is not set
   },
+
   "include": ["src"],
   "references": [{ "path": "./tsconfig.node.json" }]
 }
