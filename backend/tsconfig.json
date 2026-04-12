@@ -2,15 +2,16 @@
   "compilerOptions": {
     "target": "ESNext",
     "module": "ESNext",
-    "moduleResolution": "Node",
+    
     "outDir": "./dist",
     "rootDir": ".",
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "baseUrl": ".",
+    
     "typeRoots": ["./node_modules/@types"],
+    "ignoreDeprecations": "6.0",
     "types": ["node", "express", "cors", "cookie-parser", "jsonwebtoken", "bcryptjs"]
   },
   "include": ["src/**/*", "index.tsx"],
