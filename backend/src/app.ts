@@ -1,8 +1,8 @@
 import express, { Request, Response, NextFunction } from "express";
 import cors from "cors";
-import ExpressError from "./utils/ExpressError";
-import authRoutes from "./routes/authRoutes";
-import applicationRoutes from "./routes/applicationRoutes";
+import ExpressError from "./utils/ExpressError.js";
+import authRoutes from "./routes/authRoutes.js";
+import applicationRoutes from "./routes/applicationRoutes.js";
 import cookieParser from "cookie-parser";
 import { dirname } from "path";
 import { fileURLToPath } from "url";
@@ -17,7 +17,8 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://career-link-smoky.vercel.app"
+      "https://career-link-smoky.vercel.app",
+      "https://career-link-1.onrender.com"
     ],
     credentials: true,
   })

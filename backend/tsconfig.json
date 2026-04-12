@@ -1,19 +1,22 @@
 {
   "compilerOptions": {
     "target": "ESNext",
-    "module": "ESNext",
-    
+    "module": "NodeNext",
+
+    "rootDir": "./src",
     "outDir": "./dist",
-    "rootDir": ".",
+
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "moduleResolution": "Node",
+
+    "moduleResolution": "NodeNext",
+
     "typeRoots": ["./node_modules/@types"],
-    "ignoreDeprecations": "6.0",
     "types": ["node", "express", "cors", "cookie-parser", "jsonwebtoken", "bcryptjs"]
   },
-  "include": ["src/**/*", "index.tsx"],
+
+  "include": ["src/**/*"],
   "exclude": ["node_modules", "dist"]
 }
