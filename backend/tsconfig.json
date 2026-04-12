@@ -9,7 +9,7 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    
+    "moduleResolution": "Node",
     "typeRoots": ["./node_modules/@types"],
     "ignoreDeprecations": "6.0",
     "types": ["node", "express", "cors", "cookie-parser", "jsonwebtoken", "bcryptjs"]
